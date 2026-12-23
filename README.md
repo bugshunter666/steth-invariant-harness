@@ -6,6 +6,9 @@ one invariant, and a fork run against the real contracts.
 ## What runs offline (no RPC, no key)
 
 ```
+git clone https://github.com/bugshunter666/steth-invariant-harness
+cd steth-invariant-harness
+forge install foundry-rs/forge-std
 forge test --no-match-contract StEthFork
 ```
 
